@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FitZone Gym - Elite training facility offering state-of-the-art equipment, certified personal trainers, premium membership plans, and customizable fitness programs.">
+  <meta name="keywords" content="gym, fitness center, personal training, BMI calculator, membership plans, strength training, HIIT classes, cardio, recovery lounge">
+  <meta name="author" content="FitZone Gym">
+  <title>FitZone Gym - Transform Your Body, Transform Your Life</title>
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo" id="logo-link">Fit<span>Zone</span></a>
+      
+      <nav class="nav-links" id="nav-links">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About Us</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#membership" class="nav-link">Memberships</a>
+        <a href="#trainers" class="nav-link">Trainers</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <!-- Theme Toggle Button -->
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle Theme" title="Toggle Theme">
+          <i class="fa-solid fa-moon moon-icon"></i>
+          <i class="fa-solid fa-sun sun-icon"></i>
+        </button>
+        
+        <!-- Call to Action -->
+        <a href="#membership" class="btn btn-primary btn-sm">Join Now</a>
+        
+        <!-- Mobile Menu Toggler -->
+        <button class="mobile-menu-btn" id="mobile-toggle" aria-label="Open Navigation Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main>
+    
+    <!-- Hero (Home) Section -->
+    <section id="home" class="hero">
+      <div class="hero-content reveal">
+        <span class="hero-badge">Start Your Journey</span>
+        <h1>Transform Your <span>Body</span><br>Transform Your Life</h1>
+        <p>The ultimate fitness experience designed to push your limits, build resilience, and sculpt your ideal self.</p>
+        <div class="hero-ctas">
+          <a href="#membership" class="btn btn-primary">Choose Your Plan</a>
+          <a href="#about" class="btn btn-secondary">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about section-padding">
+      <div class="container">
+        <div class="about-grid">
+          
+          <div class="about-text reveal">
+            <div class="section-header" style="text-align: left; margin-bottom: 25px;">
+              <h2 style="display: block; margin-left: 0; transform: none; text-align: left;">Who <span>We Are</span></h2>
+            </div>
+            <h3>We Build Strength & Performance</h3>
+            <p>At FitZone Gym, we believe fitness is a lifestyle, not a chore. Established in 2018, our facility was created to provide a high-energy environment with world-class training concepts. Whether you are an elite athlete aiming for peak performance or a beginner starting a healthy transformation, we supply the space, gear, and coaching to unlock your potential.</p>
+            
+            <div class="about-features">
+              <div class="about-feature-card">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                <div>
+                  <h4>24/7 Facility Access</h4>
+                  <p>Train on your schedule. Open all day, every day of the week.</p>
+                </div>
+              </div>
+              <div class="about-feature-card">
+                <i class="fa-solid fa-dumbbell"></i>
+                <div>
+                  <h4>Elite Equipment</h4>
+                  <p>Leverage top-tier strength racks, turf sections, and cardio gear.</p>
+                </div>
+              </div>
+            </div>
+            
+            <a href="#services" class="btn btn-primary">Explore Services</a>
+          </div>
+
+          <!-- About Highlights Graphics -->
+          <div class="about-stats-panel reveal">
+            <div class="about-text">
+              <h3>Our Core Pillars</h3>
+              <p>We pride ourselves on community engagement, clinical training guidelines, and premium recovery zones. Experience a welcoming gym culture where results speak for themselves.</p>
+            </div>
+            
+            <div class="about-features" style="margin-top: 25px;">
+              <div class="about-feature-card">
+                <i class="fa-solid fa-user-shield"></i>
+                <div>
+                  <h4>Expert Supervision</h4>
+                  <p>Certified trainers present on the floor for safety and advice.</p>
+                </div>
+              </div>
+              <div class="about-feature-card">
+                <i class="fa-solid fa-spa"></i>
+                <div>
+                  <h4>Recovery Lounge</h4>
+                  <p>Access saunas, cold plunge pools, and massage therapists.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- Statistics Counters Section -->
+    <section class="stats section-padding">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item reveal">
+            <div class="stat-number" id="stat-members" data-target="1200">0</div>
+            <div class="stat-title">Active Members</div>
+          </div>
+          <div class="stat-item reveal">
+            <div class="stat-number" id="stat-trainers" data-target="15">0</div>
+            <div class="stat-title">Elite Coaches</div>
+          </div>
+          <div class="stat-item reveal">
+            <div class="stat-number" id="stat-success" data-target="98">0</div>
+            <div class="stat-title">Success Rate %</div>
+          </div>
+          <div class="stat-item reveal">
+            <div class="stat-number" id="stat-size" data-target="10000">0</div>
+            <div class="stat-title">Square Feet</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section-padding">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our <span>Services</span></h2>
+          <p>We offer specialized programs and spaces tailored to match your path to absolute physical fitness.</p>
+        </div>
+        
+        <div class="services-grid">
+          <!-- Service Card 1 -->
+          <div class="service-card reveal">
+            <div class="service-icon">
+              <i class="fa-solid fa-dumbbell"></i>
+            </div>
+            <h3>Strength & Conditioning</h3>
+            <p>Our power racks, bumper plates, and expert programming help you construct a dense foundation of functional strength.</p>
+          </div>
+          
+          <!-- Service Card 2 -->
+          <div class="service-card reveal">
+            <div class="service-icon">
+              <i class="fa-solid fa-person-running"></i>
+            </div>
+            <h3>Cardio Suite</h3>
+            <p>Modern commercial treadmills, rowers, ski-ergs, and spin bikes equipped with display dashboards to track your metabolic conditioning.</p>
+          </div>
+          
+          <!-- Service Card 3 -->
+          <div class="service-card reveal">
+            <div class="service-icon">
+              <i class="fa-solid fa-bolt"></i>
+            </div>
+            <h3>HIIT Zone</h3>
+            <p>High-intensity interval training designed to accelerate calorie combustion, burn fat, and amplify VO2 max limits.</p>
+          </div>
+          
+          <!-- Service Card 4 -->
+          <div class="service-card reveal">
+            <div class="service-icon">
+              <i class="fa-solid fa-leaf"></i>
+            </div>
+            <h3>Yoga & Flexibility</h3>
+            <p>Unwind and correct your posture. Guided classes focus on joint mobility, muscular balance, alignment, and core endurance.</p>
+          </div>
+          
+          <!-- Service Card 5 -->
+          <div class="service-card reveal">
+            <div class="service-icon">
+              <i class="fa-solid fa-apple-whole"></i>
+            </div>
+            <h3>Nutrition Strategy</h3>
+            <p>Receive localized advice, body composition scans, and structured dietary outlines customized to reach your weight goals.</p>
+          </div>
+          
+          <!-- Service Card 6 -->
+          <div class="service-card reveal">
+            <div class="service-icon">
+              <i class="fa-solid fa-hand-holding-heart"></i>
+            </div>
+            <h3>Recovery Suite</h3>
+            <p>Decompress your muscles using state-of-the-art infrared saunas, compression boots, and massage chairs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BMI Calculator Section -->
+    <section id="bmi" class="bmi-section section-padding">
+      <div class="container">
+        <div class="bmi-grid">
+          
+          <!-- Calculator Card -->
+          <div class="bmi-calc-card reveal">
+            <h3>Calculate Your <span>BMI</span></h3>
+            <p style="margin-bottom: 25px; color: var(--text-secondary);">Body Mass Index (BMI) is a starting indicator of healthy weight ratios based on height and weight metrics.</p>
+            
+            <form class="bmi-form" id="bmi-form" onsubmit="return false;">
+              <div class="bmi-form-group">
+                <label for="bmi-height">Height</label>
+                <div class="bmi-input-wrapper">
+                  <input type="number" id="bmi-height" placeholder="Enter height" min="100" max="250" required>
+                  <span>cm</span>
+                </div>
+              </div>
+              
+              <div class="bmi-form-group">
+                <label for="bmi-weight">Weight</label>
+                <div class="bmi-input-wrapper">
+                  <input type="number" id="bmi-weight" placeholder="Enter weight" min="30" max="250" required>
+                  <span>kg</span>
+                </div>
+              </div>
+              
+              <button class="btn btn-primary" id="bmi-btn" type="button">Calculate BMI</button>
+            </form>
+            
+            <!-- Result Display Panel -->
+            <div class="bmi-result-panel" id="bmi-result">
+              <div class="bmi-score-box">
+                <div>
+                  <div style="font-size: 0.85rem; text-transform: uppercase; color: var(--text-secondary);">Your Score</div>
+                  <div class="bmi-val" id="bmi-value">22.4</div>
+                </div>
+                <div class="text-right">
+                  <div style="font-size: 0.85rem; text-transform: uppercase; color: var(--text-secondary); text-align: right;">Status</div>
+                  <div class="bmi-category" id="bmi-status">Normal weight</div>
+                </div>
+              </div>
+              
+              <div class="bmi-meter-wrapper">
+                <div class="bmi-meter-bar" id="bmi-meter"></div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Info / Table Card -->
+          <div class="bmi-text-info reveal">
+            <h3>BMI Range Reference</h3>
+            <p>While BMI doesn't measure body fat percentage directly, it serves as a helpful general gauge. To attain a precise analysis of muscle mass and body fat ratios, schedule a bio-electrical impedance scan with one of our coaches.</p>
+            
+            <table class="bmi-table">
+              <thead>
+                <tr>
+                  <th>BMI Range</th>
+                  <th>Classification</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr id="row-under">
+                  <td>Below 18.5</td>
+                  <td>Underweight</td>
+                </tr>
+                <tr id="row-normal">
+                  <td>18.5 – 24.9</td>
+                  <td>Normal Weight</td>
+                </tr>
+                <tr id="row-over">
+                  <td>25.0 – 29.9</td>
+                  <td>Overweight</td>
+                </tr>
+                <tr id="row-obese">
+                  <td>30.0 and Above</td>
+                  <td>Obese</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- Membership Plans Section -->
+    <section id="membership" class="pricing section-padding">
+      <div class="container">
+        <div class="section-header">
+          <h2>Membership <span>Plans</span></h2>
+          <p>No contract bindings. Select a tier that fits your dedication and access standard resources.</p>
+        </div>
+        
+        <div class="membership-grid">
+          <!-- Basic Plan -->
+          <div class="price-card reveal">
+            <div class="price-header">
+              <h3>Basic Plan</h3>
+              <div class="price-amount">
+                <span class="currency">$</span>29<span class="period">/ month</span>
+              </div>
+            </div>
+            
+            <ul class="price-features">
+              <li><i class="fa-solid fa-circle-check"></i> 24/7 Access to cardio area</li>
+              <li><i class="fa-solid fa-circle-check"></i> Standard locker facilities</li>
+              <li><i class="fa-solid fa-circle-check"></i> 1 Free physical assessment</li>
+              <li class="disabled"><i class="fa-solid fa-circle-xmark"></i> Coach-guided sessions</li>
+              <li class="disabled"><i class="fa-solid fa-circle-xmark"></i> Free guest passes</li>
+              <li class="disabled"><i class="fa-solid fa-circle-xmark"></i> Sauna & Plunge access</li>
+            </ul>
+            
+            <a href="#contact" class="btn btn-secondary">Get Started</a>
+          </div>
+          
+          <!-- Premium Plan (Featured) -->
+          <div class="price-card featured reveal">
+            <span class="featured-badge">Best Choice</span>
+            <div class="price-header">
+              <h3>Premium Plan</h3>
+              <div class="price-amount">
+                <span class="currency">$</span>59<span class="period">/ month</span>
+              </div>
+            </div>
+            
+            <ul class="price-features">
+              <li><i class="fa-solid fa-circle-check"></i> 24/7 Full Facility access</li>
+              <li><i class="fa-solid fa-circle-check"></i> Premium lockers & showers</li>
+              <li><i class="fa-solid fa-circle-check"></i> Monthly physical assessments</li>
+              <li><i class="fa-solid fa-circle-check"></i> 2 Personal trainer check-ins</li>
+              <li><i class="fa-solid fa-circle-check"></i> 3 Guest passes per month</li>
+              <li class="disabled"><i class="fa-solid fa-circle-xmark"></i> Sauna & Plunge access</li>
+            </ul>
+            
+            <a href="#contact" class="btn btn-primary">Choose Premium</a>
+          </div>
+          
+          <!-- Pro Plan -->
+          <div class="price-card reveal">
+            <div class="price-header">
+              <h3>Elite Pro</h3>
+              <div class="price-amount">
+                <span class="currency">$</span>99<span class="period">/ month</span>
+              </div>
+            </div>
+            
+            <ul class="price-features">
+              <li><i class="fa-solid fa-circle-check"></i> 24/7 VIP Gym Access</li>
+              <li><i class="fa-solid fa-circle-check"></i> Dedicated personal lockers</li>
+              <li><i class="fa-solid fa-circle-check"></i> Weekly physical assessments</li>
+              <li><i class="fa-solid fa-circle-check"></i> Unlimited Coach sessions</li>
+              <li><i class="fa-solid fa-circle-check"></i> Unlimited Guest passes</li>
+              <li><i class="fa-solid fa-circle-check"></i> Unlimited Sauna & Plunge pool</li>
+            </ul>
+            
+            <a href="#contact" class="btn btn-secondary">Go Pro</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trainers Section -->
+    <section id="trainers" class="trainers section-padding">
+      <div class="container">
+        <div class="section-header">
+          <h2>Meet Our <span>Trainers</span></h2>
+          <p>Our coaches are fully accredited and possess years of performance experience to guide you.</p>
+        </div>
+        
+        <div class="trainers-grid">
+          <!-- Trainer 1 -->
+          <div class="trainer-card reveal">
+            <div class="trainer-img-wrapper">
+              <img src="assets/trainer_1.png" alt="Marcus Thorne - Strength Coach">
+              <div class="trainer-overlay">
+                <div class="trainer-socials">
+                  <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                  <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                  <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="trainer-info">
+              <h4>Marcus Thorne</h4>
+              <p>Strength & Conditioning</p>
+              <span>10+ Years Experience | B.S. Kinesiology</span>
+            </div>
+          </div>
+          
+          <!-- Trainer 2 -->
+          <div class="trainer-card reveal">
+            <div class="trainer-img-wrapper">
+              <img src="assets/trainer_2.png" alt="Elena Vance - Mobility Coach">
+              <div class="trainer-overlay">
+                <div class="trainer-socials">
+                  <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                  <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                  <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="trainer-info">
+              <h4>Elena Vance</h4>
+              <p>Mobility & Yoga Lead</p>
+              <span>RYT-500 Certified | Posture correction specialist</span>
+            </div>
+          </div>
+          
+          <!-- Trainer 3 -->
+          <div class="trainer-card reveal">
+            <div class="trainer-img-wrapper">
+              <img src="assets/trainer_3.png" alt="Derrick Cole - HIIT & Boxing">
+              <div class="trainer-overlay">
+                <div class="trainer-socials">
+                  <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                  <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                  <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="trainer-info">
+              <h4>Derrick Cole</h4>
+              <p>Boxing & HIIT Specialist</p>
+              <span>Active Competitor | Cardiac stamina strategist</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section-padding">
+      <div class="container">
+        <div class="section-header">
+          <h2>Gym <span>Gallery</span></h2>
+          <p>Take a look at our training floors, layout setups, and real member workout sessions.</p>
+        </div>
+        
+        <div class="gallery-grid">
+          <!-- Gallery Item 1 -->
+          <div class="gallery-item reveal" data-src="assets/gallery_1.png">
+            <img src="assets/gallery_1.png" alt="Weightlifting platform barbell">
+            <div class="gallery-hover-overlay">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+          </div>
+          
+          <!-- Gallery Item 2 -->
+          <div class="gallery-item reveal" data-src="assets/gallery_2.png">
+            <img src="assets/gallery_2.png" alt="Treadmill row in metabolic suite">
+            <div class="gallery-hover-overlay">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+          </div>
+          
+          <!-- Gallery Item 3 -->
+          <div class="gallery-item reveal" data-src="assets/hero_bg.png">
+            <img src="assets/hero_bg.png" alt="FitZone high-tech gym interior">
+            <div class="gallery-hover-overlay">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+          </div>
+          
+          <!-- Gallery Item 4 -->
+          <div class="gallery-item reveal" data-src="assets/trainer_1.png">
+            <img src="assets/trainer_1.png" alt="Strength coach Marcus Thorne training">
+            <div class="gallery-hover-overlay">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+          </div>
+          
+          <!-- Gallery Item 5 -->
+          <div class="gallery-item reveal" data-src="assets/trainer_2.png">
+            <img src="assets/trainer_2.png" alt="Elena Vance doing mobility stretching">
+            <div class="gallery-hover-overlay">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+          </div>
+          
+          <!-- Gallery Item 6 -->
+          <div class="gallery-item reveal" data-src="assets/trainer_3.png">
+            <img src="assets/trainer_3.png" alt="Derrick Cole sparring practice">
+            <div class="gallery-hover-overlay">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section-padding">
+      <div class="container">
+        <div class="section-header">
+          <h2>Client <span>Testimonials</span></h2>
+          <p>Read inspiring success stories from real members who transformed their bodies here.</p>
+        </div>
+        
+        <div class="testimonial-container reveal">
+          <div class="testimonial-slider">
+            <div class="testimonial-wrapper" id="testimonial-wrapper">
+              
+              <!-- Slide 1 -->
+              <div class="testimonial-slide">
+                <p class="testimonial-quote">"Joining FitZone completely changed my approach to fitness. The community is incredibly supportive, and the trainers really know their stuff. I lost 25 lbs and gained serious strength!"</p>
+                <div class="testimonial-client">
+                  <h4>Sarah Jenkins</h4>
+                  <p>Member since 2024</p>
+                </div>
+              </div>
+              
+              <!-- Slide 2 -->
+              <div class="testimonial-slide">
+                <p class="testimonial-quote">"The facility is top-notch, always clean, and the equipment is state-of-the-art. Marcus helped me increase my deadlift by 90 lbs while keeping my form safe. Highly recommended!"</p>
+                <div class="testimonial-client">
+                  <h4>Michael Chang</h4>
+                  <p>Competitive Powerlifter</p>
+                </div>
+              </div>
+              
+              <!-- Slide 3 -->
+              <div class="testimonial-slide">
+                <p class="testimonial-quote">"The mobility classes and recovery lounge are absolute lifesavers. Elena's coaching helped me rehab an old shoulder injury. I train pain-free now."</p>
+                <div class="testimonial-client">
+                  <h4>Emily Ross</h4>
+                  <p>Fitness Enthusiast</p>
+                </div>
+              </div>
+              
+            </div>
+          </div>
+          
+          <!-- Navigation dots -->
+          <div class="testimonial-dots" id="testimonial-dots">
+            <span class="testimonial-dot active" data-index="0"></span>
+            <span class="testimonial-dot" data-index="1"></span>
+            <span class="testimonial-dot" data-index="2"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section id="contact" class="contact section-padding">
+      <div class="container">
+        <div class="section-header">
+          <h2>Contact <span>Us</span></h2>
+          <p>Have questions about plans, classes, or corporate discounts? Send us a message.</p>
+        </div>
+        
+        <div class="contact-grid">
+          <!-- Contact Form Card -->
+          <div class="contact-card reveal">
+            <h3>Get In <span>Touch</span></h3>
+            
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="contact-form-group">
+                <label for="contact-name">Full Name</label>
+                <input type="text" id="contact-name" placeholder="John Doe" required>
+                <span class="error-msg" id="name-error">Please enter your name.</span>
+              </div>
+              
+              <div class="contact-form-group">
+                <label for="contact-email">Email Address</label>
+                <input type="email" id="contact-email" placeholder="john@example.com" required>
+                <span class="error-msg" id="email-error">Please enter a valid email address.</span>
+              </div>
+              
+              <div class="contact-form-group">
+                <label for="contact-subject">Subject</label>
+                <input type="text" id="contact-subject" placeholder="Membership Inquiry" required>
+                <span class="error-msg" id="subject-error">Please specify a subject.</span>
+              </div>
+              
+              <div class="contact-form-group">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" rows="5" placeholder="Write your message here..." required></textarea>
+                <span class="error-msg" id="message-error">Please write your message.</span>
+              </div>
+              
+              <div class="form-feedback" id="form-feedback"></div>
+              
+              <button type="submit" class="btn btn-primary" id="submit-btn">Send Message</button>
+            </form>
+          </div>
+          
+          <!-- Map & Information Column -->
+          <div class="map-card reveal">
+            <div class="contact-info-grid">
+              
+              <div class="contact-info-box">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                  <h4>Location</h4>
+                  <p>452 FitZone Dr,<br>Boston, MA 02116</p>
+                </div>
+              </div>
+              
+              <div class="contact-info-box">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                  <h4>Phone</h4>
+                  <p>(555) 234-5678<br>(555) 876-5432</p>
+                </div>
+              </div>
+              
+            </div>
+            
+            <!-- Styled Map Wrapper -->
+            <div class="map-wrapper">
+              <!-- OpenStreetMap embed as an elegant iframe -->
+              <iframe 
+                src="https://www.openstreetmap.org/export/embed.html?bbox=-71.0767%2C42.3433%2C-71.0467%2C42.3633&amp;layer=mapnik&amp;marker=42.3533%2C-71.0567" 
+                title="FitZone Gym Location Map">
+              </iframe>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        
+        <!-- About Column -->
+        <div class="footer-col footer-about">
+          <a href="#home" class="logo">Fit<span>Zone</span></a>
+          <p>At FitZone Gym, we support your health changes step by step. Join us today and elevate your body, performance, and mindset with modern resources.</p>
+          <div class="footer-social-links">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+        
+        <!-- Navigation Links Column -->
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Our Services</a></li>
+            <li><a href="#membership">Membership Plans</a></li>
+            <li><a href="#trainers">Our Coaches</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+          </ul>
+        </div>
+        
+        <!-- Opening Hours Column -->
+        <div class="footer-col">
+          <h3>Gym Hours</h3>
+          <ul class="footer-schedule">
+            <li><span class="day">Monday - Friday</span> <span>24 Hours</span></li>
+            <li><span class="day">Saturday</span> <span>5:00 AM - 10:00 PM</span></li>
+            <li><span class="day">Sunday</span> <span>7:00 AM - 8:00 PM</span></li>
+            <li><span class="day">Holidays</span> <span>8:00 AM - 4:00 PM</span></li>
+          </ul>
+        </div>
+        
+        <!-- Direct Contact Column -->
+        <div class="footer-col">
+          <h3>Contact Info</h3>
+          <ul class="footer-contact-details">
+            <li>
+              <i class="fa-solid fa-location-dot"></i>
+              <span>452 FitZone Dr, Boston, MA 02116</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-phone"></i>
+              <span>(555) 234-5678</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope"></i>
+              <span>support@fitzonegym.com</span>
+            </li>
+          </ul>
+        </div>
+        
+      </div>
+      
+      <!-- Footer Bottom Bar -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 FitZone Gym. All Rights Reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Liability Waiver</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal (For Zooming Gallery Images) -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close image popup">&times;</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="Expanded View">
+    </div>
+  </div>
+
+  <!-- Custom JavaScript -->
+  <script src="app.js"></script>
+</body>
+</html>
